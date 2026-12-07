@@ -14,6 +14,7 @@ const tracks = [
   { name: "Tireuse only", file: "audio/Octavya - Tireuse only v1.1.mp3", duration: "3:40" },
   { name: "Gen 90", file: "audio/Gen 90 v3.1.mp3", duration: "3:43" },
   { name: "Chante", file: "audio/chante 3.3.mp3", duration: "3:41" },
+  { name: "En silence (sans voix)", file: "audio/En silence 4.1 sans voix.mp3", duration: "3:56" },
   { name: "Toi et Moi (en attente audio)", file: "audio/gen 90 remix 2_ 20.11 - v3.mp3", duration: "3:43" },
 
 ];
