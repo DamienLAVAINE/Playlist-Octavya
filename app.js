@@ -1,7 +1,7 @@
 const tracks = [
   { name: "Avant-Après", file: "audio/AAP 08.12 remix 2.mp3", duration: "4:16" },
   { name: "Mito", file: "audio/Mito 08.12 mix2.mp3", duration: "5:20" },
-  { name: "QG", file: "audio/QG V12.1.mp3", duration: "4:21" },
+  { name: "QG", file: "audio/QG V1212.2.mp3", duration: "4:21" },
   { name: "GRS", file: "audio/GRS v2.6.mp3", duration: "2:57" },
   { name: "Comète", file: "audio/Comète v1.7.mp3", duration: "3:40" },
   { name: "Débranchez-le", file: "audio/Débranchez le v2.8.mp3", duration: "3:58" },
