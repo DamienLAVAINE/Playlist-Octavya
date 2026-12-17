@@ -3,7 +3,7 @@ const tracks = [
   { name: "Bats-toi", file: "audio/AAP 08.12 remix 5.mp3", duration: "4:15" },
   { name: "Mito", file: "audio/Mito 08.12 test flute 3.mp3", duration: "5:20" },
   { name: "QG", file: "audio/QG V1212.3.mp3", duration: "4:21" },
-  { name: "GRS", file: "audio/GRS v2.6.mp3", duration: "2:57" },
+  { name: "GRS", file: "audio/GRS 1612-4.mp3", duration: "3:20" },
   { name: "Comète", file: "audio/Komet 15.12.mp3", duration: "4:19" },
   { name: "Débranchez-le", file: "audio/Débranchez le v2.8.mp3", duration: "3:58" },
   { name: "Setpiste", file: "audio/setpiste 02.11.mp3", duration: "3:54" },
